@@ -39,27 +39,66 @@ public class TennisTeam {
    }
    
    //methods
-   public static void Winner() {
+   public static void getName() {
       //Player will win their game
       
    }
    
-   public static void Fault() {
+   public static void setName() {
       //Player will lose their game
    }
    
-   public static void newSeason() {
+   public static void setType() {
       //Player will gain experience
    }
    
-   public static void move(String newTeam) {
+   public static void getType() {
       //Player will update team to newTeam
    }
    
-   public static int practice() {
+   public static int setExperience() {
+      //position will increase by 1
+      return 0;
+   }
+   
+   public static void getExperience() {
+      //Player will update team to newTeam
+   }
+   
+   public static int setPosition() {
       //position will increase by 1
       return 0;
    }
 
+   public static void getPosition() {
+      //Player will update team to newTeam
+   }
+   
+   public static int setHeight() {
+      //position will increase by 1
+      return 0;
+   }
+   
+   public static void getHeight() {
+      //Player will update team to newTeam
+   }
+   
+   public static int setWin() {
+      //position will increase by 1
+      return 0;
+   }
+
+   public static void isWin() {
+      //Player will update team to newTeam
+   }
+   
+   public static int setBallard() {
+      //position will increase by 1
+      return 0;
+   }
+
+   public static void getBallard() {
+      //Player will update team to newTeam
+   }
 
 }
