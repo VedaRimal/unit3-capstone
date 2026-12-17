@@ -39,62 +39,70 @@ public class TennisTeam {
    }
    
    //methods
-   public static void getName() {
+   public String getName() {
       //Player will win their game
-      
+      return name;
    }
    
-   public static void setName() {
+   public void setName() {
       //Player will lose their game
+      this.name = name;
    }
    
-   public static void setType() {
+   public void setType() {
       //Player will gain experience
+      this.type = type;
    }
    
-   public static void getType() {
+   public String getType() {
       //Player will update team to newTeam
+      return type;
    }
    
-   public static int setExperience() {
+   public void setExperience() {
       //position will increase by 1
-      return 0;
+      this.experience = experience;   
    }
    
-   public static void getExperience() {
+   public int getExperience() {
       //Player will update team to newTeam
+      return experience;
+
    }
    
-   public static int setPosition() {
+   public void setPosition() {
       //position will increase by 1
-      return 0;
+      this.position = position;
    }
 
-   public static void getPosition() {
+   public int getPosition() {
       //Player will update team to newTeam
+      return position;
    }
    
-   public static int setHeight() {
+   public void setHeight() {
       //position will increase by 1
-      return 0;
+      this.height = height;
    }
    
-   public static void getHeight() {
+   public double getHeight() {
       //Player will update team to newTeam
+      return height;
    }
    
-   public static int setWin() {
+   public void setWin() {
       //position will increase by 1
-      return 0;
+      this.win = win;
    }
 
-   public static void isWin() {
+   public boolean isWin() {
       //Player will update team to newTeam
+      return win;
    }
    
-   public static int setBallard() {
+   public void setBallard() {
       //position will increase by 1
-      return 0;
+      this.Ballard = Ballard;
    }
 
    public static void getBallard() {
