@@ -44,12 +44,12 @@ public class TennisTeam {
       return name;
    }
    
-   public void setName() {
+   public void setName(String name) {
       //Player will lose their game
       this.name = name;
    }
    
-   public void setType() {
+   public void setType(String type) {
       //Player will gain experience
       this.type = type;
    }
@@ -59,7 +59,7 @@ public class TennisTeam {
       return type;
    }
    
-   public void setExperience() {
+   public void setExperience(int experience) {
       //position will increase by 1
       this.experience = experience;   
    }
@@ -70,7 +70,7 @@ public class TennisTeam {
 
    }
    
-   public void setPosition() {
+   public void setPosition(int position) {
       //position will increase by 1
       this.position = position;
    }
@@ -80,7 +80,7 @@ public class TennisTeam {
       return position;
    }
    
-   public void setHeight() {
+   public void setHeight(double height) {
       //position will increase by 1
       this.height = height;
    }
@@ -90,7 +90,7 @@ public class TennisTeam {
       return height;
    }
    
-   public void setWin() {
+   public void setWin(boolean win) {
       //position will increase by 1
       this.win = win;
    }
